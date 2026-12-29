@@ -30,7 +30,10 @@ A low-cost, lightweight, and portable assistive stick that automatically detects
 *Emergency Alert System:* Integrating a GPS and GSM module to send the user's real-time location via SMS to family members with a single emergency SOS button press.
 
 ## Working Demo
-[Watch the Demo Video](./prototype_video.mp4)
+[![Watch Demo Video](./prototype.jpeg)](./prototype_video.mp4)
+
+- *Repo file:* [prototype_video.mp4](./prototype_video.mp4) (opens GitHub file view / View raw)
+- *Streamable preview (optional):* Paste a *Google Drive* ("Anyone with the link can view") or *YouTube* link here if you want instant browser playback without downloading.
 
 ## Team Members (ECE - 'B')
 1. Gokul SVS

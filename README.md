@@ -1,16 +1,16 @@
 # Smart Blind Stick for Safe Navigation
 
-**Theme:** Smart Healthcare & Safety  
-**Achievement:** 1st Prize – Project Expo, Dept. of Science and Humanities, KPRIET (Sept 2026)
+*Theme:* Smart Healthcare & Safety  
+*Achievement:* 1st Prize – Project Expo, Dept. of Science and Humanities, KPRIET (Sept 2026)
 
 ## About the Project
 A low-cost, lightweight, and portable assistive stick that automatically detects nearby obstacles using an ultrasonic sensor and alerts visually impaired individuals through sound, enabling safe and independent navigation.
 
 ## Project Poster
-![Smart Blind Stick Poster](./poster.jpg)
+![Smart Blind Stick Poster](./waste_to_wealth_poster.jpeg)
 
 ## Prototype
-![Smart Blind Stick Prototype](./prototype.jpg)
+![Smart Blind Stick Prototype](./prototype.jpeg)
 
 ## Components Used
 - Arduino Nano
@@ -27,10 +27,10 @@ A low-cost, lightweight, and portable assistive stick that automatically detects
 2. Lightweight and portable to carry.
 
 ## Future Scope
-**Emergency Alert System:** Integrating a GPS and GSM module to send the user's real-time location via SMS to family members with a single emergency SOS button press.
+*Emergency Alert System:* Integrating a GPS and GSM module to send the user's real-time location via SMS to family members with a single emergency SOS button press.
 
 ## Working Demo
-[Watch the Demo Video](./video_1.mp4)
+[Watch the Demo Video](./prototype_video.mp4)
 
 ## Team Members (ECE - 'B')
 1. Gokul SVS
@@ -38,4 +38,3 @@ A low-cost, lightweight, and portable assistive stick that automatically detects
 3. Dairus S
 4. Chandru S S
 5. Kabilesh N
-

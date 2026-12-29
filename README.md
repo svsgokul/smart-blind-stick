@@ -38,4 +38,4 @@ A low-cost, lightweight, and portable assistive stick that automatically detects
 3. Dairus S
 4. Chandru S S
 5. Kabilesh N
-6.
+
